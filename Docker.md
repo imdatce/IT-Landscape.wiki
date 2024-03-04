@@ -1,6 +1,4 @@
-Je documentatie ziet er al behoorlijk compleet uit! Ik heb enkele kleine aanpassingen aangebracht om de tekst wat duidelijker te maken en de stappen te verbeteren. Hier is de herziene versie:
-
----
+![docker](https://images.app.goo.gl/Eh4f9RB8Q5XUesrt8)---
 
 **Inleiding tot Docker:**
 
