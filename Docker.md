@@ -1,5 +1,4 @@
-![docker](https://images.app.goo.gl/Eh4f9RB8Q5XUesrt8)---
-
+![docker](https://miro.medium.com/v2/resize:fit:1272/format:webp/1*uP9k-kBDzlzawL6Y96q6xQ.png)
 **Inleiding tot Docker:**
 
 Docker is een platform voor het ontwikkelen, verzenden en implementeren van applicaties binnen gecontaineriseerde omgevingen. In plaats van traditionele virtuele machines te gebruiken, maakt Docker gebruik van containers, die geïsoleerde omgevingen bieden waarin applicaties en hun afhankelijkheden kunnen worden uitgevoerd.
