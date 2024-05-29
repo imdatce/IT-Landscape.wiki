@@ -13,8 +13,9 @@ Zorg ervoor dat Docker en Docker Compose op uw computer zijn geïnstalleerd. U k
 Maak een directory voor uw project aan en ga naar deze directory. Bijvoorbeeld:
 
 
-**_mkdir my-mongo-project_**
-**_cd my-mongo-project_**
+**_mkdir IT_Mongo_**
+**_cd IT_Mongo_**
+<img width="463" alt="Screenshot 2024-05-29 at 17 31 38" src="https://github.com/imdatce/IT-Landscape/assets/126975081/2431921b-9247-4140-be51-d866cfa3ef37">
 
 ***
 
@@ -39,6 +40,7 @@ _**services:**_
 _**volumes:**_
   _**mongo-data:**_
 
+<img width="905" alt="Screenshot 2024-05-29 at 17 34 11" src="https://github.com/imdatce/IT-Landscape/assets/126975081/be46ba7b-57ad-4c35-a24f-ddd5fa2eb3ad">
 
 Dit `docker-compose.yml` bestand bevat de volgende componenten:
 
@@ -59,6 +61,7 @@ Voer in de terminal de volgende opdracht uit in de directory waar het `docker-co
 
 _**docker-compose up -d**_
 
+<img width="567" alt="Screenshot 2024-05-29 at 17 35 57" src="https://github.com/imdatce/IT-Landscape/assets/126975081/04decce1-07d8-4515-945c-7bf5ef2c967f">
 
 Deze opdracht start de MongoDB container op de achtergrond.
 
@@ -70,8 +73,9 @@ Gebruik de volgende opdracht om te controleren of MongoDB draait:
 
 _**docker ps**_
 
-U zou een container met de naam `my-mongo-container` in de uitvoer moeten zien. U kunt ook controleren door verbinding te maken met MongoDB. Gebruik een MongoDB-client of een andere MongoDB-tool (bijvoorbeeld MongoDB Compass):
+<img width="572" alt="Screenshot 2024-05-29 at 17 36 29" src="https://github.com/imdatce/IT-Landscape/assets/126975081/e9db7291-352a-41fa-919f-791862ced5c3">
 
+U zou een container met de naam `my-mongo-container` in de uitvoer moeten zien. U kunt ook controleren door verbinding te maken met MongoDB. Gebruik een MongoDB-client of een andere MongoDB-tool (bijvoorbeeld MongoDB Compass):
 
 _**Host: localhost**_
 _**Port: 27017**_
