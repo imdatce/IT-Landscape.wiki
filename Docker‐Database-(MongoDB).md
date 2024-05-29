@@ -153,12 +153,6 @@ _**Password: example**_
 
 Door deze stappen te volgen, kunt u eenvoudig verbinding maken met uw MongoDB database, hetzij via de command line client of via MongoDB Compass.
 
-
-
-
-
-
-
 # Maak een Database en Collectie
 Nadat u bent verbonden, klik op de "Create Database" knop in het navigatiepaneel aan de linkerkant.
 Voer een naam in voor de nieuwe database en de eerste collectie. Bijvoorbeeld, database naam: ImdatDbTest, collectie naam: students.
@@ -172,10 +166,10 @@ Klik op de "Insert Document" knop en voeg studentendocumenten toe in JSON-indeli
 
 ```bash
 {
-  "naam": "Ali",
-  "achternaam": "Veli",
-  "leeftijd": 20,
-  "afdeling": "1"
+  "Name": "Ali",
+  "Surname": "Veli",
+  "Age": 20,
+  "Class": "1"
 }
 ```
 
@@ -183,10 +177,10 @@ Voeg een ander studentendocument toe:
 
 ```bash
 {
-  "naam": "Aisha",
-  "achternaam": "Yilmaz",
-  "leeftijd": 22,
-  "afdeling": "2"
+  "Name": "Aisha",
+  "Surname": "Yilmaz",
+  "Age": 22,
+  "Class": "2"
 }
 ```
 
@@ -212,10 +206,10 @@ Werk de leeftijd van de student bij, bijvoorbeeld:
 
 ```bash
 {
-  "naam": "Ali",
-  "achternaam": "Veli",
-  "leeftijd": 21,
-  "afdeling": "1"
+  "Name": "Ali",
+  "Surname": "Veli",
+  "AGE": 21,
+  "Class": "1"
 }
 ```
 Sla de wijzigingen op.
@@ -226,7 +220,7 @@ Maak een aggregatie-pijplijn om het gemiddelde leeftijd van studenten te bereken
 
 ```bash
 [
-  { "$group": { "_id": null, "gemiddelde_leeftijd": { "$avg": "$leeftijd" } } }
+  { "$group": { "_id": null, "Avg_Age": { "$avg": "$Age" } } }
 ]
 ```
 
