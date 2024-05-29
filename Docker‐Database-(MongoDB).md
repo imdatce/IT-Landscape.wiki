@@ -27,32 +27,55 @@ Maak in de projectdirectory een bestand genaamd `docker-compose.yml` en voeg de 
 
 
 _**version: '3.8'**_
+
 _**services:**_
+
 _**mongo:**_
+
 _**image: mongo:latest**_
+
 _**container_name: my-mongo-container**_
+
 _**ports:**_
+
 _**- "27017:27017"**_
+
 _**environment:**_
+
 _**MONGO_INITDB_ROOT_USERNAME: root**_
+
 _**MONGO_INITDB_ROOT_PASSWORD: example**_
+
 _**volumes:**_
+
 _**- mongo-data:/data/db**_
+
 _**volumes:**_
+
 _**mongo-data:**_
 
+
 <img width="905" alt="Screenshot 2024-05-29 at 17 34 11" src="https://github.com/imdatce/IT-Landscape/assets/126975081/be46ba7b-57ad-4c35-a24f-ddd5fa2eb3ad">
+
 
 Dit `docker-compose.yml` bestand bevat de volgende componenten:
 
 - **version**: De versie van het Compose-bestand.
+
 - **services**: Definieert de MongoDB containerdienst.
+
 - **mongo**: Naam van de dienst. Dit wordt onze MongoDB container.
+
 - **image**: Geeft aan welke Docker image gebruikt moet worden (`mongo:latest`).
+
 - **container_name**: De naam die aan de container wordt gegeven.
+
 - **ports**: Poorttoewijzing tussen de host en de container (`27017:27017`).
+
 - **environment**: Omgevingsvariabelen (root gebruikersnaam en wachtwoord).
+
 - **volumes**: Een Docker volume voor het opslaan van MongoDB-gegevens.
+
 
 ***
 
@@ -60,9 +83,12 @@ Dit `docker-compose.yml` bestand bevat de volgende componenten:
 
 Voer in de terminal de volgende opdracht uit in de directory waar het `docker-compose.yml` bestand zich bevindt:
 
+
 _**docker-compose up -d**_
 
+
 <img width="567" alt="Screenshot 2024-05-29 at 17 35 57" src="https://github.com/imdatce/IT-Landscape/assets/126975081/04decce1-07d8-4515-945c-7bf5ef2c967f">
+
 
 Deze opdracht start de MongoDB container op de achtergrond.
 
@@ -70,18 +96,27 @@ Deze opdracht start de MongoDB container op de achtergrond.
 
 ## 5. Controleren of MongoDB Draait
 
+
 Gebruik de volgende opdracht om te controleren of MongoDB draait:
+
 
 _**docker ps**_
 
+
 <img width="572" alt="Screenshot 2024-05-29 at 17 36 29" src="https://github.com/imdatce/IT-Landscape/assets/126975081/e9db7291-352a-41fa-919f-791862ced5c3">
+
 
 U zou een container met de naam `my-mongo-container` in de uitvoer moeten zien. U kunt ook controleren door verbinding te maken met MongoDB. Gebruik een MongoDB-client of een andere MongoDB-tool (bijvoorbeeld MongoDB Compass):
 
+
 _**Host: localhost**_
+
 _**Port: 27017**_
+
 _**Username: root**_
+
 _**Password: example**_
+
 
 
 ***
@@ -90,17 +125,21 @@ _**Password: example**_
 
 De container stoppen:
 
+
 _**docker-compose down**_
 
 
 De logs bekijken:
 
+
 _**docker-compose logs mongo**_
+
 
 Verbinden met de MongoDB-shell:
 
 
 _**docker exec -it my-mongo-container mongo -u root -p example**_
+
 
 ***
 
@@ -114,6 +153,8 @@ Het `volumes` gedeelte in het `docker-compose.yml` bestand zorgt ervoor dat uw g
 
 Als u de configuratie van MongoDB wilt wijzigen, kunt u de omgevingsvariabelen en andere instellingen in het `docker-compose.yml` bestand aanpassen. Mogelijk moet u de container opnieuw starten om de wijzigingen door te voeren:
 
+
 _**docker-compose down**_
+
 _**docker-compose up -d**_
 
