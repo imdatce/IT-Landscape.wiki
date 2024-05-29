@@ -15,6 +15,7 @@ Maak een directory voor uw project aan en ga naar deze directory. Bijvoorbeeld:
 
 **_mkdir IT_Mongo_**
 **_cd IT_Mongo_**
+
 <img width="463" alt="Screenshot 2024-05-29 at 17 31 38" src="https://github.com/imdatce/IT-Landscape/assets/126975081/2431921b-9247-4140-be51-d866cfa3ef37">
 
 ***
@@ -26,19 +27,18 @@ Maak in de projectdirectory een bestand genaamd `docker-compose.yml` en voeg de 
 
 _**version: '3.8'**_
 _**services:**_
-  _**mongo:**_
-    _**image: mongo:latest**_
-    _**container_name: my-mongo-container**_
-    _**ports:**_
-      _**- "27017:27017"**_
-    _**environment:**_
-      _**MONGO_INITDB_ROOT_USERNAME: root**_
-      _**MONGO_INITDB_ROOT_PASSWORD: example**_
-    _**volumes:**_
-      _**- mongo-data:/data/db**_
-
+_**mongo:**_
+_**image: mongo:latest**_
+_**container_name: my-mongo-container**_
+_**ports:**_
+_**- "27017:27017"**_
+_**environment:**_
+_**MONGO_INITDB_ROOT_USERNAME: root**_
+_**MONGO_INITDB_ROOT_PASSWORD: example**_
 _**volumes:**_
-  _**mongo-data:**_
+_**- mongo-data:/data/db**_
+_**volumes:**_
+_**mongo-data:**_
 
 <img width="905" alt="Screenshot 2024-05-29 at 17 34 11" src="https://github.com/imdatce/IT-Landscape/assets/126975081/be46ba7b-57ad-4c35-a24f-ddd5fa2eb3ad">
 
