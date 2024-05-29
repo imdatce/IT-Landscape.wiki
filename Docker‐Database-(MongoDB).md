@@ -158,3 +158,36 @@ _**docker-compose down**_
 
 _**docker-compose up -d**_
 
+
+
+# Verbinden met MongoDB met een Client
+
+## a. Verbinden met de MongoDB Command Line Client (mongo shell)
+
+U kunt de MongoDB command line client openen door het volgende commando in uw terminal of command line uit te voeren:
+
+```bash
+mongo --host localhost --port 27017 -u root -p example --authenticationDatabase admin
+```
+
+Dit commando maakt verbinding met de MongoDB server die draait op localhost, met de gebruikersnaam `root` en het wachtwoord `example`.
+
+## b. Verbinden met MongoDB Compass
+
+1. **Download en Installeer MongoDB Compass**: Download en installeer MongoDB Compass vanaf de [MongoDB Compass pagina](https://www.mongodb.com/try/download/compass).
+
+2. **Start MongoDB Compass**.
+
+3. **Voer de Verbinding Informatie In**:
+   - **Hostname**: `localhost`
+   - **Port**: `27017`
+   - **Authentication**: `Username / Password`
+   - **Username**: `root`
+   - **Password**: `example`
+   - **Authentication Database**: `admin`
+
+4. **Test de Verbinding**: Klik op de "Test" knop om de verbinding te testen.
+
+5. **Maak Verbinding**: Klik op de "Connect" knop om verbinding te maken.
+
+Door deze stappen te volgen, kunt u eenvoudig verbinding maken met uw MongoDB database, hetzij via de command line client of via MongoDB Compass.
