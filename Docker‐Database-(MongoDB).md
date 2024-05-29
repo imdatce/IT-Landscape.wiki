@@ -169,23 +169,27 @@ Klik op de "Create Database" knop om uw database en collectie aan te maken.
 ## Voeg Studentenrecords Toe
 Selecteer de students collectie.
 Klik op de "Insert Document" knop en voeg studentendocumenten toe in JSON-indeling. Bijvoorbeeld:
-json
-Copy code
+
+```bash
 {
   "naam": "Ali",
   "achternaam": "Veli",
   "leeftijd": 20,
   "afdeling": "1"
 }
+```
+
 Voeg een ander studentendocument toe:
-json
-Copy code
+
+```bash
 {
   "naam": "Aisha",
   "achternaam": "Yilmaz",
   "leeftijd": 22,
   "afdeling": "2"
 }
+```
+
 Voeg de documenten toe en sla ze op.
 
 <img width="817" alt="Screenshot 2024-05-29 at 18 04 52" src="https://github.com/imdatce/IT-Landscape/assets/126975081/3199e05d-5735-4014-931d-37951153db15">
@@ -194,33 +198,38 @@ Voeg de documenten toe en sla ze op.
 ## Data Query en Filtering
 Klik op het "Filter" tabblad in de students collectie.
 Schrijf de volgende query om studenten te filteren op class:
-json
-Copy code
+
+```bash
 { "class": "1" }
+```
+
 Voer de query uit en bekijk de resultaten. Alleen studenten van de "1" afdeling worden weergegeven.
 
 ## Data Bijwerken
 In de students collectie, selecteer het document dat u wilt bijwerken (bijvoorbeeld, "Ali Veli").
 Nadat u het document hebt geselecteerd, klik op de "Edit Document" knop.
 Werk de leeftijd van de student bij, bijvoorbeeld:
-json
-Copy code
+
+```bash
 {
   "naam": "Ali",
   "achternaam": "Veli",
   "leeftijd": 21,
   "afdeling": "1"
 }
+```
 Sla de wijzigingen op.
 
 ## Aggregatiebewerkingen
 Klik op het "Aggregation" tabblad in de students collectie.
 Maak een aggregatie-pijplijn om het gemiddelde leeftijd van studenten te berekenen. Bijvoorbeeld:
-json
-Copy code
+
+```bash
 [
   { "$group": { "_id": null, "gemiddelde_leeftijd": { "$avg": "$leeftijd" } } }
 ]
+```
+
 Voer de pijplijn uit en bekijk de resultaten.
 
 
