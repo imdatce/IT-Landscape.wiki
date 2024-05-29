@@ -13,9 +13,9 @@ Zorg ervoor dat Docker en Docker Compose op uw computer zijn geïnstalleerd. U k
 Maak een directory voor uw project aan en ga naar deze directory. Bijvoorbeeld:
 
 ```bash
-**_mkdir IT_Mongo_**
+mkdir IT_Mongo
 
-**_cd IT_Mongo_**
+cd IT_Mongo
 ```
 
 <img width="463" alt="Screenshot 2024-05-29 at 17 31 38" src="https://github.com/imdatce/IT-Landscape/assets/126975081/2431921b-9247-4140-be51-d866cfa3ef37">
@@ -85,7 +85,7 @@ Dit `docker-compose.yml` bestand bevat de volgende componenten:
 Voer in de terminal de volgende opdracht uit in de directory waar het `docker-compose.yml` bestand zich bevindt:
 
 ```bash
-_**docker-compose up -d**_
+docker-compose up -d
 ```
 
 
@@ -102,7 +102,7 @@ Deze opdracht start de MongoDB container op de achtergrond.
 Gebruik de volgende opdracht om te controleren of MongoDB draait:
 
 ```bash
-_**docker ps**_
+docker ps
 ```
 
 
@@ -136,14 +136,14 @@ _**docker-compose down**_
 De logs bekijken:
 
 ```bash
-_**docker-compose logs mongo**_
+docker-compose logs mongo
 ```
 
 
 Verbinden met de MongoDB-shell:
 
 ```bash
-_**docker exec -it my-mongo-container mongo -u root -p example**_
+docker exec -it my-mongo-container mongo -u root -p example
 ```
 
 
@@ -160,7 +160,7 @@ Het `volumes` gedeelte in het `docker-compose.yml` bestand zorgt ervoor dat uw g
 Als u de configuratie van MongoDB wilt wijzigen, kunt u de omgevingsvariabelen en andere instellingen in het `docker-compose.yml` bestand aanpassen. Mogelijk moet u de container opnieuw starten om de wijzigingen door te voeren:
 
 ```bash
-_**docker-compose down**_
+docker-compose down
 
 _**docker-compose up -d**_
 ```
