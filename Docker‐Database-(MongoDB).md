@@ -124,61 +124,6 @@ _**Password: example**_
 
 ***
 
-## 6. MongoDB Beheer
-
-De container stoppen:
-
-```bash
-_**docker-compose down**_
-```
-
-
-De logs bekijken:
-
-```bash
-docker-compose logs mongo
-```
-
-
-Verbinden met de MongoDB-shell:
-
-```bash
-docker exec -it my-mongo-container mongo -u root -p example
-```
-
-
-***
-
-## 7. Gegevens Opslag
-
-Het `volumes` gedeelte in het `docker-compose.yml` bestand zorgt ervoor dat uw gegevens persistent zijn. Zelfs als de MongoDB-container wordt gestopt en verwijderd, worden de gegevens opgeslagen in het Docker volume `mongo-data`.
-
-***
-
-## 8. Configuratie Wijzigingen
-
-Als u de configuratie van MongoDB wilt wijzigen, kunt u de omgevingsvariabelen en andere instellingen in het `docker-compose.yml` bestand aanpassen. Mogelijk moet u de container opnieuw starten om de wijzigingen door te voeren:
-
-```bash
-docker-compose down
-
-_**docker-compose up -d**_
-```
-
-
-
-# Verbinden met MongoDB met een Client
-
-## a. Verbinden met de MongoDB Command Line Client (mongo shell)
-
-U kunt de MongoDB command line client openen door het volgende commando in uw terminal of command line uit te voeren:
-
-```bash
-mongo --host localhost --port 27017 -u root -p example --authenticationDatabase admin
-```
-
-Dit commando maakt verbinding met de MongoDB server die draait op localhost, met de gebruikersnaam `root` en het wachtwoord `example`.
-
 ## b. Verbinden met MongoDB Compass
 
 1. **Download en Installeer MongoDB Compass**: Download en installeer MongoDB Compass vanaf de [MongoDB Compass pagina](https://www.mongodb.com/try/download/compass).
