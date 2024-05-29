@@ -138,8 +138,17 @@ _**Password: example**_
    - **Password**: `example`
    - **Authentication Database**: `admin`
 
+<img width="999" alt="Screenshot 2024-05-29 at 17 52 36" src="https://github.com/imdatce/IT-Landscape/assets/126975081/d227a1e6-8199-472e-90d8-eb6b23304686">
+
+<img width="1024" alt="Screenshot 2024-05-29 at 17 53 34" src="https://github.com/imdatce/IT-Landscape/assets/126975081/bc0760f6-d8eb-4d9e-bcb2-b14a3dc4e257">
+
+
+
 4. **Test de Verbinding**: Klik op de "Test" knop om de verbinding te testen.
 
 5. **Maak Verbinding**: Klik op de "Connect" knop om verbinding te maken.
+
+<img width="510" alt="Screenshot 2024-05-29 at 17 54 41" src="https://github.com/imdatce/IT-Landscape/assets/126975081/a246094a-34d3-4e3c-a0be-4bc37dd73b24">
+
 
 Door deze stappen te volgen, kunt u eenvoudig verbinding maken met uw MongoDB database, hetzij via de command line client of via MongoDB Compass.
