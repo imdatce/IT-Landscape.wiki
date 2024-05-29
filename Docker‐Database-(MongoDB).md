@@ -27,33 +27,33 @@ cd IT_Mongo
 Maak in de projectdirectory een bestand genaamd `docker-compose.yml` en voeg de volgende inhoud toe:
 
 
-_**version: '3.8'**_
+version: '3.8'
 
-_**services:**_
+services:
 
-_**mongo:**_
+mongo:
 
-_**image: mongo:latest**_
+image: mongo:latest
 
-_**container_name: my-mongo-container**_
+container_name: my-mongo-container
 
-_**ports:**_
+ports:
 
-_**- "27017:27017"**_
+- "27017:27017"
 
-_**environment:**_
+environment:
 
-_**MONGO_INITDB_ROOT_USERNAME: root**_
+MONGO_INITDB_ROOT_USERNAME: root
 
-_**MONGO_INITDB_ROOT_PASSWORD: example**_
+MONGO_INITDB_ROOT_PASSWORD: example
 
-_**volumes:**_
+volumes:
 
-_**- mongo-data:/data/db**_
+- mongo-data:/data/db
 
-_**volumes:**_
+volumes:
 
-_**mongo-data:**_
+mongo-data:
 
 
 <img width="905" alt="Screenshot 2024-05-29 at 17 34 11" src="https://github.com/imdatce/IT-Landscape/assets/126975081/be46ba7b-57ad-4c35-a24f-ddd5fa2eb3ad">
