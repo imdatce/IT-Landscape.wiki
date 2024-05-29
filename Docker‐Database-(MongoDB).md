@@ -1,8 +1,12 @@
 # Docker en Docker Compose Installatie en Configuratie
 
+***
+
 ## 1. Docker en Docker Compose Installatie
 
 Zorg ervoor dat Docker en Docker Compose op uw computer zijn geïnstalleerd. U kunt deze tools downloaden van de officiële Docker-website en de installatie-instructies volgen.
+
+***
 
 ## 2. Projectdirectory Aanmaken
 
@@ -11,6 +15,8 @@ Maak een directory voor uw project aan en ga naar deze directory. Bijvoorbeeld:
 
 **_mkdir my-mongo-project_**
 **_cd my-mongo-project_**
+
+***
 
 ## 3. Maak het docker-compose.yml Bestand
 
@@ -45,6 +51,8 @@ Dit `docker-compose.yml` bestand bevat de volgende componenten:
 - **environment**: Omgevingsvariabelen (root gebruikersnaam en wachtwoord).
 - **volumes**: Een Docker volume voor het opslaan van MongoDB-gegevens.
 
+***
+
 ## 4. MongoDB Starten met Docker Compose
 
 Voer in de terminal de volgende opdracht uit in de directory waar het `docker-compose.yml` bestand zich bevindt:
@@ -53,6 +61,8 @@ _**docker-compose up -d**_
 
 
 Deze opdracht start de MongoDB container op de achtergrond.
+
+***
 
 ## 5. Controleren of MongoDB Draait
 
@@ -68,6 +78,8 @@ _**Port: 27017**_
 _**Username: root**_
 _**Password: example**_
 
+
+***
 
 ## 6. MongoDB Beheer
 
@@ -85,9 +97,13 @@ Verbinden met de MongoDB-shell:
 
 _**docker exec -it my-mongo-container mongo -u root -p example**_
 
+***
+
 ## 7. Gegevens Opslag
 
 Het `volumes` gedeelte in het `docker-compose.yml` bestand zorgt ervoor dat uw gegevens persistent zijn. Zelfs als de MongoDB-container wordt gestopt en verwijderd, worden de gegevens opgeslagen in het Docker volume `mongo-data`.
+
+***
 
 ## 8. Configuratie Wijzigingen
 
