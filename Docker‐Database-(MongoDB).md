@@ -2,7 +2,7 @@
 
 ***
 
-### 1. Docker en Docker Compose Installatie:
+###1. Docker en Docker Compose Installatie:
 
 Zorg ervoor dat Docker en Docker Compose op uw computer zijn geïnstalleerd. U kunt deze tools downloaden van de officiële Docker-website en de installatie-instructies volgen.
 
