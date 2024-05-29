@@ -152,3 +152,77 @@ _**Password: example**_
 
 
 Door deze stappen te volgen, kunt u eenvoudig verbinding maken met uw MongoDB database, hetzij via de command line client of via MongoDB Compass.
+
+
+
+
+
+
+
+# Maak een Database en Collectie
+Nadat u bent verbonden, klik op de "Create Database" knop in het navigatiepaneel aan de linkerkant.
+Voer een naam in voor de nieuwe database en de eerste collectie. Bijvoorbeeld, database naam: ImdatDbTest, collectie naam: students.
+
+
+Klik op de "Create Database" knop om uw database en collectie aan te maken.
+
+## Voeg Studentenrecords Toe
+Selecteer de students collectie.
+Klik op de "Insert Document" knop en voeg studentendocumenten toe in JSON-indeling. Bijvoorbeeld:
+json
+Copy code
+{
+  "naam": "Ali",
+  "achternaam": "Veli",
+  "leeftijd": 20,
+  "afdeling": "1"
+}
+Voeg een ander studentendocument toe:
+json
+Copy code
+{
+  "naam": "Aisha",
+  "achternaam": "Yilmaz",
+  "leeftijd": 22,
+  "afdeling": "2"
+}
+Voeg de documenten toe en sla ze op.
+
+<img width="817" alt="Screenshot 2024-05-29 at 18 04 52" src="https://github.com/imdatce/IT-Landscape/assets/126975081/3199e05d-5735-4014-931d-37951153db15">
+
+
+## Data Query en Filtering
+Klik op het "Filter" tabblad in de students collectie.
+Schrijf de volgende query om studenten te filteren op class:
+json
+Copy code
+{ "class": "1" }
+Voer de query uit en bekijk de resultaten. Alleen studenten van de "1" afdeling worden weergegeven.
+
+## Data Bijwerken
+In de students collectie, selecteer het document dat u wilt bijwerken (bijvoorbeeld, "Ali Veli").
+Nadat u het document hebt geselecteerd, klik op de "Edit Document" knop.
+Werk de leeftijd van de student bij, bijvoorbeeld:
+json
+Copy code
+{
+  "naam": "Ali",
+  "achternaam": "Veli",
+  "leeftijd": 21,
+  "afdeling": "1"
+}
+Sla de wijzigingen op.
+
+## Aggregatiebewerkingen
+Klik op het "Aggregation" tabblad in de students collectie.
+Maak een aggregatie-pijplijn om het gemiddelde leeftijd van studenten te berekenen. Bijvoorbeeld:
+json
+Copy code
+[
+  { "$group": { "_id": null, "gemiddelde_leeftijd": { "$avg": "$leeftijd" } } }
+]
+Voer de pijplijn uit en bekijk de resultaten.
+
+
+Samenvatting
+Met deze stappen hebben we een studentendatabase gemaakt, studentenrecords toegevoegd, gegevens gequeryd en bijgewerkt, en een eenvoudige aggregatiebewerking uitgevoerd met MongoDB Compass. Deze voorbeeldscenario laat de basisfuncties van MongoDB Compass zien en hoe deze kunnen worden gebruikt.
