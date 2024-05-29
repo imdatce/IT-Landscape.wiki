@@ -1,13 +1,13 @@
 # Docker en Docker Compose Installatie en Configuratie
 
 ***
-> 1. Docker en Docker Compose Installatie:
+> ## 1. Docker en Docker Compose Installatie:
 
 Zorg ervoor dat Docker en Docker Compose op uw computer zijn geïnstalleerd. U kunt deze tools downloaden van de officiële Docker-website en de installatie-instructies volgen.
 
 ***
 
-## 2. Projectdirectory Aanmaken
+> ## 2. Projectdirectory Aanmaken
 
 Maak een directory voor uw project aan en ga naar deze directory. Bijvoorbeeld:
 
@@ -21,7 +21,7 @@ cd IT_Mongo
 
 ***
 
-## 3. Maak het docker-compose.yml Bestand
+> ## 3. Maak het docker-compose.yml Bestand
 
 Maak in de projectdirectory een bestand genaamd `docker-compose.yml` en voeg de volgende inhoud toe:
 
@@ -79,7 +79,7 @@ Dit `docker-compose.yml` bestand bevat de volgende componenten:
 
 ***
 
-## 4. MongoDB Starten met Docker Compose
+> ## 4. MongoDB Starten met Docker Compose
 
 Voer in de terminal de volgende opdracht uit in de directory waar het `docker-compose.yml` bestand zich bevindt:
 
@@ -95,7 +95,7 @@ Deze opdracht start de MongoDB container op de achtergrond.
 
 ***
 
-## 5. Controleren of MongoDB Draait
+> ## 5. Controleren of MongoDB Draait
 
 
 Gebruik de volgende opdracht om te controleren of MongoDB draait:
@@ -123,7 +123,7 @@ _**Password: example**_
 
 ***
 
-## b. Verbinden met MongoDB Compass
+> ## 6. Verbinden met MongoDB Compass
 
 1. **Download en Installeer MongoDB Compass**: Download en installeer MongoDB Compass vanaf de [MongoDB Compass pagina](https://www.mongodb.com/try/download/compass).
 
@@ -152,7 +152,7 @@ _**Password: example**_
 
 Door deze stappen te volgen, kunt u eenvoudig verbinding maken met uw MongoDB database, hetzij via de command line client of via MongoDB Compass.
 
-# Maak een Database en Collectie
+> ## 7. Maak een Database en Collectie
 Nadat u bent verbonden, klik op de "Create Database" knop in het navigatiepaneel aan de linkerkant.
 Voer een naam in voor de nieuwe database en de eerste collectie. Bijvoorbeeld, database naam: ImdatDbTest, collectie naam: students.
 
