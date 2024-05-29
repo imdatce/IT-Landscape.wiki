@@ -14,6 +14,7 @@ Maak een directory voor uw project aan en ga naar deze directory. Bijvoorbeeld:
 
 
 **_mkdir IT_Mongo_**
+
 **_cd IT_Mongo_**
 
 <img width="463" alt="Screenshot 2024-05-29 at 17 31 38" src="https://github.com/imdatce/IT-Landscape/assets/126975081/2431921b-9247-4140-be51-d866cfa3ef37">
