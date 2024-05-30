@@ -119,10 +119,8 @@ Dit zal een Docker-image met de tag "mywebserver" bouwen op basis van de Dockerf
 
 **Docker Compose:**
 
-Docker Compose is een tool waarmee u eenvoudig meerdere Docker-containers kunt beheren als é
-
-én enkele applicatie. Zie bovenstaande uitleg en het voorbeeld `docker-compose.yml`-bestand voor meer informatie.
+Docker Compose is een tool waarmee u eenvoudig meerdere Docker-containers kunt beheren als een enkele applicatie. Zie bovenstaande uitleg en het voorbeeld `docker-compose.yml`-bestand voor meer informatie.
 
 ---
 
-Dit zou een volledige en duidelijke documentatie moeten zijn voor het gebruik van Docker, inclusief installatie-instructies, basiscommando's, Dockerfile en Docker Compose. Als je nog verdere vragen hebt, laat het me dan gerust weten!
+Dit zou een volledige en duidelijke documentatie moeten zijn voor het gebruik van Docker, inclusief installatie-instructies, basiscommando's, Dockerfile en Docker Compose.
