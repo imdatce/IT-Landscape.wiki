@@ -46,13 +46,13 @@ Voor meer informatie en documentatie, bezoek de [officiële MongoDB website](htt
 ---
 
 ***
-> ## 1. Docker en Docker Compose Installatie:
+> ## 2. Docker en Docker Compose Installatie:
 
 Zorg ervoor dat Docker en Docker Compose op uw computer zijn geïnstalleerd. U kunt deze tools downloaden van de officiële Docker-website en de installatie-instructies volgen.
 
 ***
 
-> ## 2. Projectdirectory Aanmaken
+> ## 3. Projectdirectory Aanmaken
 
 Maak een directory voor uw project aan en ga naar deze directory. Bijvoorbeeld:
 
@@ -66,7 +66,7 @@ cd IT_Mongo
 
 ***
 
-> ## 3. Maak het docker-compose.yml Bestand
+> ## 4. Maak het docker-compose.yml Bestand
 
 Maak in de projectdirectory een bestand genaamd `docker-compose.yml` en voeg de volgende inhoud toe:
 
@@ -124,7 +124,7 @@ Dit `docker-compose.yml` bestand bevat de volgende componenten:
 
 ***
 
-> ## 4. MongoDB Starten met Docker Compose
+> ## 5. MongoDB Starten met Docker Compose
 
 Voer in de terminal de volgende opdracht uit in de directory waar het `docker-compose.yml` bestand zich bevindt:
 
@@ -140,7 +140,7 @@ Deze opdracht start de MongoDB container op de achtergrond.
 
 ***
 
-> ## 5. Controleren of MongoDB Draait
+> ## 6. Controleren of MongoDB Draait
 
 
 Gebruik de volgende opdracht om te controleren of MongoDB draait:
@@ -168,7 +168,7 @@ _**Password: example**_
 
 ***
 
-> ## 6. Verbinden met MongoDB Compass
+> ## 7. Verbinden met MongoDB Compass
 
 1. **Download en Installeer MongoDB Compass**: Download en installeer MongoDB Compass vanaf de [MongoDB Compass pagina](https://www.mongodb.com/try/download/compass).
 
@@ -197,7 +197,7 @@ _**Password: example**_
 
 Door deze stappen te volgen, kunt u eenvoudig verbinding maken met uw MongoDB database, hetzij via de command line client of via MongoDB Compass.
 
-> ## 7. Maak een Database en Collectie
+> ## 8. Maak een Database en Collectie
 Nadat u bent verbonden, klik op de "Create Database" knop in het navigatiepaneel aan de linkerkant.
 Voer een naam in voor de nieuwe database en de eerste collectie. Bijvoorbeeld, database naam: ImdatDbTest, collectie naam: students.
 
