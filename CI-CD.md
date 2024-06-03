@@ -15,6 +15,8 @@ git clone https://github.com/docker/getting-started-app.git
 ```
 <img width="569" alt="1" src="https://github.com/imdatce/IT-Landscape/assets/126975081/9d7b852a-dd8c-483a-ad2c-c0f9e1843fab">
 
+***
+
 Controleer de inhoud van de gekloonde repository:
 ```
 ├── getting-started-app/
@@ -26,6 +28,8 @@ Controleer de inhoud van de gekloonde repository:
 ```
 <img width="385" alt="2" src="https://github.com/imdatce/IT-Landscape/assets/126975081/bbbb70b9-cb31-483e-bb27-5e946b3a388c">
 
+***
+
 #### 3. Bouw het Docker Image
 
 ##### 3.1 Dockerfile Maken
@@ -36,6 +40,8 @@ touch Dockerfile
 ```
 <img width="423" alt="3" src="https://github.com/imdatce/IT-Landscape/assets/126975081/52c8d491-e2ab-46c3-8b57-16e7419d1c50">
 
+***
+ 
 Voeg de volgende inhoud toe aan de Dockerfile met een teksteditor:
 ```Dockerfile
 # syntax=docker/dockerfile:1
@@ -49,6 +55,8 @@ EXPOSE 3000
 ```
 <img width="678" alt="4" src="https://github.com/imdatce/IT-Landscape/assets/126975081/cf6cc431-6914-48bd-847d-e74707b40f10">
 
+***
+ 
 ##### 3.2 Image Bouwen
 Bouw het Docker image met de volgende opdracht:
 ```bash
@@ -56,6 +64,8 @@ docker build -t getting-started .
 ```
 <img width="574" alt="5" src="https://github.com/imdatce/IT-Landscape/assets/126975081/443c4ac1-e14a-4997-9bd8-17e99d523fd4">
 
+***
+ 
 #### 4. Start een Container
 Start de container met de volgende opdracht:
 ```bash
@@ -63,17 +73,26 @@ docker run -dp 127.0.0.1:3000:3000 getting-started
 ```
 <img width="568" alt="6" src="https://github.com/imdatce/IT-Landscape/assets/126975081/ebdc7b3d-c2e5-4c7a-9e4f-5a2645f23319">
 
+***
+ 
 Controleer of de container draait door `docker ps` uit te voeren:
 ```bash
 docker ps
 ```
+
+***
+ 
 <img width="560" alt="Screenshot 2024-06-03 at 09 46 25" src="https://github.com/imdatce/IT-Landscape/assets/126975081/bb943390-a1e8-45b9-b9f5-bc13a65f77a0">
 <img width="1073" alt="Screenshot 2024-06-03 at 09 45 54" src="https://github.com/imdatce/IT-Landscape/assets/126975081/fc459d20-6d25-4af0-86c9-b8e572d79b25">
 
+***
+ 
 Open je webbrowser en ga naar [http://localhost:3000](http://localhost:3000). Je zou nu de applicatie moeten zien draaien.
 <img width="598" alt="Screenshot 2024-06-03 at 09 44 27" src="https://github.com/imdatce/IT-Landscape/assets/126975081/41220781-f64c-4c1b-b02a-2899594d0aeb">
 <img width="569" alt="Screenshot 2024-06-03 at 09 45 09" src="https://github.com/imdatce/IT-Landscape/assets/126975081/1086e170-dc3f-4b3d-9525-3848dd8204fa">
 
+***
+ 
 ### Deel 2: Image Automatisch Pushen naar GitHub Packages
 
 #### 1. Workflow Bestanden Maken
@@ -81,6 +100,8 @@ Maak een nieuwe directory `.github/workflows` in je project en voeg een nieuw YA
 
 <img width="327" alt="Screenshot 2024-06-03 at 10 26 31" src="https://github.com/imdatce/IT-Landscape/assets/126975081/6b6291b9-591e-4bbc-9718-d8f47ecc2c38">
 
+***
+ 
 #### 2. Inhoud van de Workflow Bestanden
 Voeg de volgende inhoud toe aan `docker-publish.yml` om je image automatisch te bouwen en te pushen naar GitHub Packages wanneer je een nieuwe release maakt:
 
@@ -139,6 +160,8 @@ jobs:
 ```
 <img width="881" alt="Screenshot 2024-06-03 at 10 38 54" src="https://github.com/imdatce/IT-Landscape/assets/126975081/31b3f2a1-0dbc-4c06-b498-96dfae4b68a4">
 
+***
+ 
 ### Uitleg van de Workflow Stappen
 
 1. **Triggeren op push naar `release` branch:**
@@ -385,10 +408,18 @@ Nadat je deze stappen hebt voltooid, zal deze workflow automatisch worden geacti
 
 
 Nadat dit is voltooid, zal de workflow worden geactiveerd en je Docker-image uploaden naar zowel Docker Hub als GitHub Packages. Je kunt de status en uitvoer van de workflow volgen vanuit het Actions tabblad.
-<img width="915" alt="Screenshot 2024-06-03 at 10 13 14" src="https://github.com/imdatce/IT-Landscape/assets/126975081/1190301b-ed94-465b-b0c3-e8133f3fa8f2">
 
+***
+ 
 <img width="770" alt="Screenshot 2024-06-03 at 10 13 24" src="https://github.com/imdatce/IT-Landscape/assets/126975081/cdd52efa-c512-45e6-b05e-beb28cde4fdf">
 
+***
+ 
 <img width="241" alt="Screenshot 2024-06-03 at 10 28 18" src="https://github.com/imdatce/IT-Landscape/assets/126975081/0c6304e8-e35a-43c6-b9c4-bd9beedfab02">
 
+***
+ 
+<img width="981" alt="Screenshot 2024-06-03 at 10 41 46" src="https://github.com/imdatce/IT-Landscape/assets/126975081/109960ce-4eca-4fb5-89d3-91bcbab744f7">
 
+***
+ 
