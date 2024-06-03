@@ -383,5 +383,12 @@ Nadat je deze stappen hebt voltooid, zal deze workflow automatisch worden geacti
 3. Klik op de Draft a new release knop.
 4. Voeg een nieuwe release tag en titel toe, en klik vervolgens op de Publish release knop.
 
+
 Nadat dit is voltooid, zal de workflow worden geactiveerd en je Docker-image uploaden naar zowel Docker Hub als GitHub Packages. Je kunt de status en uitvoer van de workflow volgen vanuit het Actions tabblad.
+<img width="915" alt="Screenshot 2024-06-03 at 10 13 14" src="https://github.com/imdatce/IT-Landscape/assets/126975081/1190301b-ed94-465b-b0c3-e8133f3fa8f2">
+
+<img width="770" alt="Screenshot 2024-06-03 at 10 13 24" src="https://github.com/imdatce/IT-Landscape/assets/126975081/cdd52efa-c512-45e6-b05e-beb28cde4fdf">
+
+<img width="241" alt="Screenshot 2024-06-03 at 10 28 18" src="https://github.com/imdatce/IT-Landscape/assets/126975081/0c6304e8-e35a-43c6-b9c4-bd9beedfab02">
+
 
