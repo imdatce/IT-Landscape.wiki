@@ -68,6 +68,7 @@ Controleer of de container draait door `docker ps` uit te voeren:
 docker ps
 ```
 <img width="560" alt="Screenshot 2024-06-03 at 09 46 25" src="https://github.com/imdatce/IT-Landscape/assets/126975081/bb943390-a1e8-45b9-b9f5-bc13a65f77a0">
+<img width="1073" alt="Screenshot 2024-06-03 at 09 45 54" src="https://github.com/imdatce/IT-Landscape/assets/126975081/fc459d20-6d25-4af0-86c9-b8e572d79b25">
 
 Open je webbrowser en ga naar [http://localhost:3000](http://localhost:3000). Je zou nu de applicatie moeten zien draaien.
 <img width="598" alt="Screenshot 2024-06-03 at 09 44 27" src="https://github.com/imdatce/IT-Landscape/assets/126975081/41220781-f64c-4c1b-b02a-2899594d0aeb">
