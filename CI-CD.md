@@ -78,6 +78,7 @@ Open je webbrowser en ga naar [http://localhost:3000](http://localhost:3000). Je
 
 #### 1. Workflow Bestanden Maken
 Maak een nieuwe directory `.github/workflows` in je project en voeg een nieuw YAML-bestand toe, bijvoorbeeld `docker-publish.yml`.
+
 <img width="327" alt="Screenshot 2024-06-03 at 10 26 31" src="https://github.com/imdatce/IT-Landscape/assets/126975081/6b6291b9-591e-4bbc-9718-d8f47ecc2c38">
 
 #### 2. Inhoud van de Workflow Bestanden
